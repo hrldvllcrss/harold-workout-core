@@ -33,23 +33,23 @@ const WORKOUTS = {
     warmupSearchUrl: "https://www.youtube.com/results?search_query=5+minute+warm+up+before+pilates+beginner",
     exercises: [
       { name: "Pilates Hundred (Modified)", sets: 2, reps: "30 seconds",
-        videoSearch: "https://www.youtube.com/results?search_query=pilates+hundred+modified+beginner+tutorial",
+        videoId: "UaqpuUzs1i8",
         howTo: "Lie on your back with knees bent at 90° (tabletop position). Lift your head, neck, and shoulders off the mat. Extend your arms alongside your body, hovering a few inches off the floor. Pump your arms up and down in small, controlled movements while breathing in for 5 pumps and out for 5 pumps.",
         tips: "Keep your lower back pressed into the mat. If your neck gets tired, rest your head down briefly. For an easier version, keep your feet on the floor with knees bent. Focus on your breathing pattern." },
       { name: "Single Leg Stretch", sets: 2, reps: "8 per leg",
-        videoSearch: "https://www.youtube.com/results?search_query=pilates+single+leg+stretch+beginner+tutorial",
+        videoId: "e5KKgeRoG74",
         howTo: "Lie on your back, lift your head and shoulders off the mat. Pull one knee into your chest while extending the other leg out at a 45° angle (or higher for easier). Place your hands on the bent knee. Switch legs in a smooth, controlled motion, pulling the opposite knee in.",
         tips: "Keep your core engaged and lower back flat on the mat. The lower you extend your straight leg, the harder it is — start higher if needed. Move with control, not speed." },
       { name: "Pilates Roll-Up (Modified)", sets: 2, reps: "8 reps",
-        videoSearch: "https://www.youtube.com/results?search_query=pilates+roll+up+modified+beginner+tutorial",
+        videoId: "PGnibcCcAUE",
         howTo: "Lie on your back with arms extended overhead. Slowly curl your chin to your chest, then peel your spine off the mat one vertebra at a time, reaching your arms toward your toes. Slowly roll back down with control, placing each vertebra back on the mat one at a time.",
         tips: "If you can't roll all the way up, only go as far as you can with control. Use your abs, not momentum. Bend your knees slightly if your hamstrings are tight. Think of it as 'peeling' your spine off the floor." },
       { name: "Pilates Criss-Cross", sets: 2, reps: "10 per side",
-        videoSearch: "https://www.youtube.com/results?search_query=pilates+criss+cross+beginner+tutorial",
+        videoId: "gzaCxDVQL90",
         howTo: "Lie on your back with hands behind your head, elbows wide. Lift your head and shoulders off the mat. Bring your right elbow toward your left knee while extending your right leg out. Switch sides, bringing your left elbow to your right knee. Alternate in a controlled twisting motion.",
         tips: "Rotate from your ribcage, not just your elbows. Keep both shoulder blades off the mat throughout. The twist comes from your obliques. Go slow — this isn't a bicycle crunch, it's a controlled rotation." },
       { name: "Pilates Swimming", sets: 2, reps: "20 seconds",
-        videoSearch: "https://www.youtube.com/results?search_query=pilates+swimming+exercise+beginner+tutorial",
+        videoId: "bY6ZyiO_7ek",
         howTo: "Lie face down with arms extended overhead and legs straight behind you. Lift your arms, chest, and legs slightly off the mat. Flutter your opposite arm and leg up and down in small, controlled movements (right arm + left leg, then switch), as if you're swimming.",
         tips: "Keep your gaze down to protect your neck. Lift from your back muscles, not by crunching your neck. Keep movements small and controlled. Breathe steadily — inhale for 5 counts, exhale for 5 counts." },
     ],
@@ -62,23 +62,23 @@ const WORKOUTS = {
     warmupSearchUrl: "https://www.youtube.com/results?search_query=5+minute+warm+up+before+pilates+lower+body+beginner",
     exercises: [
       { name: "Pilates Squats with Pulses", sets: 2, reps: "15 reps",
-        videoSearch: "https://www.youtube.com/results?search_query=pilates+squat+pulses+beginner+tutorial",
+        videoId: "uyj7evsQAuI",
         howTo: "Stand with feet shoulder-width apart, toes slightly turned out. Lower into a squat position (thighs parallel to floor or as low as comfortable). At the bottom, pulse up and down a few inches for 3 pulses, then stand all the way up. That's one rep.",
         tips: "Keep your weight in your heels and chest lifted. The pulses should be small — just a few inches of movement. Squeeze your glutes as you stand up. Hold a chair for balance if needed." },
       { name: "Pilates Glute Bridge with Leg Lift", sets: 2, reps: "10 per leg",
-        videoSearch: "https://www.youtube.com/results?search_query=pilates+glute+bridge+leg+lift+beginner",
+        videoId: "LORVjN2bg5o",
         howTo: "Lie on your back with knees bent, feet flat on the floor. Lift your hips into a bridge position. While holding the bridge, extend one leg straight up toward the ceiling (or at a 45° angle). Lower the leg back down, keeping hips lifted. Complete all reps on one leg, then switch.",
         tips: "Keep your hips level — don't let them drop when you lift a leg. Squeeze your glutes hard to maintain the bridge. If extending the leg fully is too hard, just lift the knee slightly off the ground." },
       { name: "Side-Lying Inner Thigh Lifts", sets: 2, reps: "12 per leg",
-        videoSearch: "https://www.youtube.com/results?search_query=pilates+inner+thigh+lift+side+lying+beginner",
+        videoId: "-N0ySPkXE08",
         howTo: "Lie on your side. Cross your top leg over and place that foot flat on the floor in front of your bottom leg. Keeping your bottom leg straight, lift it up toward the ceiling as high as you can. Lower slowly. Complete all reps, then switch sides.",
         tips: "This targets the inner thigh of your bottom leg. Keep the movement controlled — no swinging. Point or flex your foot for variation. Prop your head up with your hand for comfort." },
       { name: "Pilates Fire Hydrants", sets: 2, reps: "12 per leg",
-        videoSearch: "https://www.youtube.com/results?search_query=pilates+fire+hydrant+exercise+beginner+tutorial",
+        videoId: "9Rrz2R2Y6AQ",
         howTo: "Start on all fours with hands under shoulders and knees under hips. Keeping your knee bent at 90°, lift one leg out to the side until your thigh is roughly parallel to the floor. Lower with control. Complete all reps on one side, then switch.",
         tips: "Keep your hips level — don't lean to the opposite side. Squeeze your glute at the top. Core stays tight throughout. Add small pulses at the top for extra burn." },
       { name: "Standing Pilates Leg Circles", sets: 2, reps: "10 per leg",
-        videoSearch: "https://www.youtube.com/results?search_query=pilates+standing+leg+circles+beginner+tutorial",
+        videoId: "pg4WRNkbnjA",
         howTo: "Stand tall, holding a wall or chair for balance. Lift one leg out in front of you slightly. Draw small circles with your leg (about the size of a basketball). Do 10 circles in one direction, then reverse. Switch legs.",
         tips: "Keep your standing leg slightly bent for stability. Engage your core to keep your torso still. The circles should come from your hip joint. Start with small circles and gradually make them bigger as you feel comfortable." },
     ],
@@ -91,23 +91,23 @@ const WORKOUTS = {
     warmupSearchUrl: "https://www.youtube.com/results?search_query=5+minute+warm+up+before+pilates+beginner",
     exercises: [
       { name: "Pilates Toe Taps", sets: 2, reps: "10 per leg",
-        videoSearch: "https://www.youtube.com/results?search_query=pilates+toe+taps+exercise+beginner+tutorial",
+        videoId: "KAs2Cgp85LU",
         howTo: "Lie on your back with knees bent at 90° in tabletop position (shins parallel to floor). Keeping your knee bent, slowly lower one foot to tap the floor, then lift it back to tabletop. Alternate legs.",
         tips: "Keep your lower back pressed into the mat throughout — this is the key! If your back arches, you've lowered too far. Move slowly and with control. This is a great beginner core exercise." },
       { name: "Modified Plank Hold", sets: 2, reps: "20–30 sec",
-        videoSearch: "https://www.youtube.com/results?search_query=pilates+modified+plank+hold+beginner+tutorial",
+        videoId: "QUAzWJcLCik",
         howTo: "Place your forearms on the ground, elbows under shoulders. Rest on your knees (not toes). Your body should form a straight line from head to knees. Hold the position, keeping your core tight.",
         tips: "Don't let your hips sag or pike up. Breathe normally. Squeeze your glutes. When this feels easy, try lifting to your toes for a full plank." },
       { name: "Pilates Scissor Kicks", sets: 2, reps: "10 per leg",
-        videoSearch: "https://www.youtube.com/results?search_query=pilates+scissor+kicks+beginner+tutorial",
+        videoId: "26xt2OH2B8k",
         howTo: "Lie on your back. Lift both legs toward the ceiling. Lower one leg toward the floor while pulling the other leg gently toward you with both hands. Switch legs in a scissor-like motion, keeping both legs as straight as possible.",
         tips: "Keep your lower back pressed into the mat. Lift your head and shoulders for more challenge, or keep them down for an easier version. The lower the descending leg goes, the harder it is — keep it higher to start." },
       { name: "Side-Lying Oblique Crunch", sets: 2, reps: "10 per side",
-        videoSearch: "https://www.youtube.com/results?search_query=pilates+side+lying+oblique+crunch+beginner",
+        videoId: "pMNWYqYYWs4",
         howTo: "Lie on your side with legs stacked and slightly forward. Place your top hand behind your head. Crunch your top elbow toward your top hip, lifting your upper body sideways. Lower with control. Complete all reps, then switch sides.",
         tips: "The movement is small — focus on squeezing your obliques. Don't pull on your neck. Keep your hips stacked and stable. Breathe out as you crunch up." },
       { name: "Pilates Saw Stretch", sets: 2, reps: "8 per side",
-        videoSearch: "https://www.youtube.com/results?search_query=pilates+saw+stretch+exercise+beginner+tutorial",
+        videoId: "1XcU-WsTcaU",
         howTo: "Sit tall with legs spread wider than hip-width, arms extended to the sides in a T position. Twist your torso to the right, then reach your left hand toward your right foot, 'sawing' past your little toe. Return to center and repeat on the other side.",
         tips: "Sit up as tall as you can before twisting. Keep both sit bones on the floor as you rotate. Exhale as you reach forward, inhale as you return to center. This stretches your hamstrings and spine while working your obliques." },
     ],
@@ -120,23 +120,23 @@ const WORKOUTS = {
     warmupSearchUrl: "https://www.youtube.com/results?search_query=5+minute+warm+up+before+pilates+lower+body+beginner",
     exercises: [
       { name: "Sumo Squat Pulses", sets: 2, reps: "15 reps",
-        videoSearch: "https://www.youtube.com/results?search_query=pilates+sumo+squat+pulses+beginner+tutorial",
+        videoId: "kjlfpqXnyL8",
         howTo: "Stand with feet wider than shoulder-width, toes pointed out at 45°. Lower into a deep squat. At the bottom, pulse up and down a few inches. Stay low the entire time — don't fully stand up between pulses.",
         tips: "Keep your knees tracking over your toes. Stay upright through your torso — don't lean forward. This targets inner thighs and glutes. Squeeze your glutes with each pulse." },
       { name: "Pilates Bridge with Marching", sets: 2, reps: "10 per leg",
-        videoSearch: "https://www.youtube.com/results?search_query=pilates+bridge+marching+beginner+tutorial",
+        videoId: "KsYwYl13IDc",
         howTo: "Lie on your back with knees bent, feet flat on the floor. Lift your hips into a bridge. While holding the bridge, lift one foot off the floor (marching motion), then place it back down. Alternate legs, keeping hips lifted and stable throughout.",
         tips: "The challenge is keeping your hips level and still while marching. Don't let your hips drop or rock side to side. Squeeze your glutes hard. Start with small lifts and progress to higher marches." },
       { name: "Clamshells", sets: 2, reps: "15 per side",
-        videoSearch: "https://www.youtube.com/results?search_query=pilates+clamshell+exercise+beginner+tutorial",
+        videoId: "lp-VUWbFrYg",
         howTo: "Lie on your side with knees bent at 45° and feet together. Keeping your feet touching, lift your top knee as high as you can (like a clamshell opening) without moving your pelvis. Lower slowly. Complete all reps, then switch sides.",
         tips: "Keep your hips stacked — don't roll backward. Squeeze your glute at the top. If it's too easy, wrap a resistance band above your knees." },
       { name: "Pilates Curtsy Lunges", sets: 2, reps: "10 per leg",
-        videoSearch: "https://www.youtube.com/results?search_query=pilates+curtsy+lunge+beginner+tutorial",
+        videoId: "nIKCaa2d4Ts",
         howTo: "Stand tall with feet hip-width apart. Step your right foot behind and to the left of your left foot (as if doing a curtsy). Bend both knees to lower down, keeping your chest up. Push through your front foot to return to standing. Complete all reps on one side, then switch.",
         tips: "This targets the outer glutes and inner thighs. Keep your torso upright. Hold a wall or chair for balance if needed. Don't let your front knee extend past your toes." },
       { name: "Side-Lying Leg Circles", sets: 2, reps: "10 per leg",
-        videoSearch: "https://www.youtube.com/results?search_query=pilates+side+lying+leg+circles+beginner+tutorial",
+        videoId: "pg4WRNkbnjA",
         howTo: "Lie on your side with your bottom leg bent for stability. Lift your top leg to hip height. Draw small circles with your top leg — 10 in one direction, then 10 in the reverse direction. Switch sides.",
         tips: "Keep your hips stacked and still — the movement comes only from your leg. Start with small circles and gradually make them bigger. This works the outer thigh and hip stabilizers. Keep your core engaged throughout." },
     ],
@@ -205,6 +205,7 @@ export default function Tracker() {
   const [selDay, setSelDay] = useState(null);
   const [expandedEx, setExpandedEx] = useState(null);
   const [showWarmup, setShowWarmup] = useState(false);
+  const [activeVideo, setActiveVideo] = useState(null);
 
   useEffect(() => { saveData(data); }, [data]);
 
@@ -281,10 +282,11 @@ export default function Tracker() {
     const d = week.days[selDay];
     const wInfo = d.workoutKey ? WORKOUTS[d.workoutKey] : null;
     const allExDone = d.exercises ? d.exercises.every(e => e.done) : true;
+    const hasVideo = d.type === "workout" && wInfo && activeVideo;
 
     return (
-      <div style={{fontFamily:"system-ui,sans-serif", maxWidth:700, margin:"0 auto", padding:16}}>
-        <button onClick={() => { setSelDay(null); setExpandedEx(null); setShowWarmup(false); }} style={{padding:"6px 16px", background:"#4F46E5", color:"white", border:"none", borderRadius:8, cursor:"pointer", fontWeight:600, fontSize:13, marginBottom:12}}>
+      <div style={{fontFamily:"system-ui,sans-serif", maxWidth: hasVideo ? "100%" : 700, margin:"0 auto", padding:16}}>
+        <button onClick={() => { setSelDay(null); setExpandedEx(null); setShowWarmup(false); setActiveVideo(null); }} style={{padding:"6px 16px", background:"#4F46E5", color:"white", border:"none", borderRadius:8, cursor:"pointer", fontWeight:600, fontSize:13, marginBottom:12}}>
           ← Back to Week {selWeek}
         </button>
 
@@ -311,7 +313,8 @@ export default function Tracker() {
 
         {/* --- WORKOUT DAY --- */}
         {d.type === "workout" && wInfo && (
-          <div>
+          <div style={{display:"flex", gap:16, alignItems:"flex-start"}}>
+            <div style={{flex:1, minWidth:0}}>
             {/* Workout header */}
             <div style={{padding:"10px 14px", borderRadius:8, marginBottom:14, background:wInfo.bg, border:`1px solid ${wInfo.border}`}}>
               <span style={{fontWeight:700, color:wInfo.color, fontSize:17}}>{wInfo.name}</span>
@@ -360,8 +363,9 @@ export default function Tracker() {
               {d.exercises.map((ex, ei) => {
                 const exInfo = wInfo.exercises[ei];
                 const isOpen = expandedEx === ei;
+                const isPlaying = activeVideo === exInfo.videoId;
                 return (
-                  <div key={ei} style={{border: ex.done ? "2px solid #86EFAC" : "1px solid #E5E7EB", borderRadius:12, overflow:"hidden", background: ex.done ? "#F0FDF4" : "white"}}>
+                  <div key={ei} style={{border: ex.done ? "2px solid #86EFAC" : isPlaying ? "2px solid #4F46E5" : "1px solid #E5E7EB", borderRadius:12, overflow:"hidden", background: ex.done ? "#F0FDF4" : "white"}}>
                     {/* Exercise Header */}
                     <div style={{display:"flex", justifyContent:"space-between", alignItems:"center", padding:"12px 14px", background: ex.done ? "#DCFCE7" : "#F9FAFB", borderBottom:"1px solid #E5E7EB", flexWrap:"wrap", gap:6}}>
                       <div style={{flex:1, minWidth:150}}>
@@ -371,11 +375,11 @@ export default function Tracker() {
                         </div>
                       </div>
                       <div style={{display:"flex", gap:6, flexWrap:"wrap"}}>
-                        {exInfo.videoSearch && (
-                          <a href={exInfo.videoSearch} target="_blank" rel="noopener noreferrer" style={{
+                        {exInfo.videoId && (
+                          <button onClick={() => setActiveVideo(isPlaying ? null : exInfo.videoId)} style={{
                             padding:"4px 10px", border:"1px solid #D1D5DB", borderRadius:6, cursor:"pointer",
-                            background:"white", color:"#DC2626", fontWeight:600, fontSize:11, textDecoration:"none", display:"inline-flex", alignItems:"center"
-                          }}>▶ Video</a>
+                            background: isPlaying ? "#DC2626" : "white", color: isPlaying ? "white" : "#DC2626", fontWeight:600, fontSize:11
+                          }}>{isPlaying ? "⏹ Stop" : "▶ Video"}</button>
                         )}
                         <button onClick={() => setExpandedEx(isOpen ? null : ei)} style={{
                           padding:"4px 10px", border:"1px solid #D1D5DB", borderRadius:6, cursor:"pointer",
@@ -422,6 +426,35 @@ export default function Tracker() {
                 );
               })}
             </div>
+            </div>
+
+            {/* Right column: sticky video player */}
+            {activeVideo && (
+              <div style={{flex:1, minWidth:0, position:"sticky", top:16, alignSelf:"flex-start"}}>
+                <div style={{borderRadius:12, overflow:"hidden", border:"1px solid #E5E7EB", background:"#000"}}>
+                  <iframe
+                    key={activeVideo}
+                    width="100%"
+                    style={{display:"block", aspectRatio:"16/9"}}
+                    src={`https://www.youtube-nocookie.com/embed/${activeVideo}?autoplay=1&loop=1&playlist=${activeVideo}&mute=1&rel=0&modestbranding=1`}
+                    title="Exercise demo"
+                    frameBorder="0"
+                    allow="autoplay; encrypted-media"
+                    allowFullScreen
+                  />
+                  <div style={{padding:"10px 12px", background:"#1F2937"}}>
+                    <div style={{fontSize:12, color:"#9CA3AF", marginBottom:4}}>Now playing</div>
+                    <div style={{fontSize:14, fontWeight:700, color:"white"}}>
+                      {wInfo.exercises.find(e => e.videoId === activeVideo)?.name}
+                    </div>
+                    <button onClick={() => setActiveVideo(null)} style={{
+                      marginTop:8, width:"100%", padding:"6px 0", background:"#374151", color:"#D1D5DB",
+                      border:"1px solid #4B5563", borderRadius:6, cursor:"pointer", fontSize:12, fontWeight:600
+                    }}>Close Video</button>
+                  </div>
+                </div>
+              </div>
+            )}
           </div>
         )}
 
@@ -536,7 +569,7 @@ export default function Tracker() {
           const wI = d.workoutKey ? WORKOUTS[d.workoutKey] : null;
           const isRest = d.type === "rest";
           return (
-            <div key={di} onClick={() => { if(!isRest){ setSelDay(di); setExpandedEx(null); setShowWarmup(false); }}}
+            <div key={di} onClick={() => { if(!isRest){ setSelDay(di); setExpandedEx(null); setShowWarmup(false); setActiveVideo(null); }}}
               style={{
                 display:"flex", alignItems:"center", gap:12, padding:"12px 14px",
                 borderRadius:10, cursor: isRest?"default":"pointer",
